@@ -55,16 +55,16 @@ const orderSchema = mongoose.Schema({
       type: String,
       required: true,
     },
-    paymentMethod: {
-      type: String,
-      required: true,
-    },
-    createdAt:{
-        type:Date,
-        default:Date.now()
-      }
+  },
+  paymentMethod: {
+    type: String,
+    required: true,
+  },
+  createdAt: {
+    type: Date,
+    default: Date.now(),
   },
 });
 
-const Order=mongoose.model('Order',orderSchema)
-module.exports=Order
+const Order = mongoose.model("Order", orderSchema);
+module.exports = Order;
